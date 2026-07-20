@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>家電ショッピングサイト｜商品一覧</title>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="site-header">
+<a class="logo" href="index.html">KADEN SHOP</a>
+<form class="search-area">
+<input placeholder="商品を検索" type="search"/>
+<button type="submit">検索</button>
+</form>
+<nav class="header-nav">
+<a href="#">ログイン</a>
+<a href="#">お気に入り</a>
+<a href="#">カート</a>
+</nav>
+</header>
+<nav class="category-nav">
+<a href="#">テレビ</a>
+<a href="#">冷蔵庫</a>
+<a href="#">洗濯機</a>
+<a href="#">エアコン</a>
+<a href="#">掃除機</a>
+<a href="#">キッチン家電</a>
+</nav>
+<main class="page-container fade-target">
+<p class="breadcrumb"><a href="index.html">トップ</a> &gt; 商品一覧</p>
+<div class="listing-layout">
+<aside class="sidebar fade-target">
+<h2>商品を絞り込む</h2>
+<div class="filter-group">
+<h3>カテゴリー</h3>
+<label><input type="checkbox"/> テレビ</label>
+<label><input type="checkbox"/> 冷蔵庫</label>
+<label><input type="checkbox"/> 洗濯機</label>
+<label><input type="checkbox"/> 掃除機</label>
+</div>
+<div class="filter-group">
+<h3>価格帯</h3>
+<label><input name="price" type="radio"/> 5万円未満</label>
+<label><input name="price" type="radio"/> 5万～10万円</label>
+<label><input name="price" type="radio"/> 10万円以上</label>
+</div>
+<button class="button full">絞り込む</button>
+</aside>
+<section class="product-list-area fade-target">
+<div class="section-heading">
+<div>
+<h1>商品一覧</h1>
+<p>24件の商品があります</p>
+</div>
+<select>
+<option>おすすめ順</option>
+<option>価格が安い順</option>
+<option>価格が高い順</option>
+<option>新着順</option>
+</select>
+</div>
+<div class="product-grid three-columns">
+<article class="product-card fade-target" data-brand="Sample Brand" data-name="4K液晶テレビ 50インチ" data-price="89,800円">
+<div class="image-placeholder">商品画像</div>
+<p class="brand">Sample Brand</p>
+<h2>4K液晶テレビ 50インチ</h2>
+<p class="price">89,800円</p>
+<button class="button quick-view-button" type="button">クイックビュー</button><a class="button secondary" href="detail.html">詳細を見る</a>
+<button aria-label="お気に入りに追加" class="card-favorite-button" type="button">♡</button></article>
+<article class="product-card fade-target" data-brand="Sample Brand" data-name="大型冷蔵庫 450L" data-price="128,000円">
+<div class="image-placeholder">商品画像</div>
+<p class="brand">Sample Brand</p>
+<h2>大型冷蔵庫 450L</h2>
+<p class="price">128,000円</p>
+<button class="button quick-view-button" type="button">クイックビュー</button><a class="button secondary" href="detail.html">詳細を見る</a>
+<button aria-label="お気に入りに追加" class="card-favorite-button" type="button">♡</button></article>
+<article class="product-card fade-target" data-brand="Sample Brand" data-name="ドラム式洗濯乾燥機" data-price="198,000円">
+<div class="image-placeholder">商品画像</div>
+<p class="brand">Sample Brand</p>
+<h2>ドラム式洗濯乾燥機</h2>
+<p class="price">198,000円</p>
+<button class="button quick-view-button" type="button">クイックビュー</button><a class="button secondary" href="detail.html">詳細を見る</a>
+<button aria-label="お気に入りに追加" class="card-favorite-button" type="button">♡</button></article>
+<article class="product-card fade-target" data-brand="Sample Brand" data-name="コードレス掃除機" data-price="39,800円">
+<div class="image-placeholder">商品画像</div>
+<p class="brand">Sample Brand</p>
+<h2>コードレス掃除機</h2>
+<p class="price">39,800円</p>
+<button class="button quick-view-button" type="button">クイックビュー</button><a class="button secondary" href="detail.html">詳細を見る</a>
+<button aria-label="お気に入りに追加" class="card-favorite-button" type="button">♡</button></article>
+<article class="product-card fade-target" data-brand="Sample Brand" data-name="高機能エアコン 14畳" data-price="119,800円">
+<div class="image-placeholder">商品画像</div>
+<p class="brand">Sample Brand</p>
+<h2>高機能エアコン 14畳</h2>
+<p class="price">119,800円</p>
+<button class="button quick-view-button" type="button">クイックビュー</button><a class="button secondary" href="detail.html">詳細を見る</a>
+<button aria-label="お気に入りに追加" class="card-favorite-button" type="button">♡</button></article>
+<article class="product-card fade-target" data-brand="Sample Brand" data-name="スチームオーブンレンジ" data-price="64,800円">
+<div class="image-placeholder">商品画像</div>
+<p class="brand">Sample Brand</p>
+<h2>スチームオーブンレンジ</h2>
+<p class="price">64,800円</p>
+<button class="button quick-view-button" type="button">クイックビュー</button><a class="button secondary" href="detail.html">詳細を見る</a>
+<button aria-label="お気に入りに追加" class="card-favorite-button" type="button">♡</button></article>
+</div>
+<div class="pagination">
+<a href="#">前へ</a>
+<a class="active" href="#">1</a>
+<a href="#">2</a>
+<a href="#">3</a>
+<a href="#">次へ</a>
+</div>
+</section>
+</div>
+</main>
+<footer class="site-footer">
+<p>会社情報　｜　利用規約　｜　お問い合わせ</p>
+<p>© 2026 KADEN SHOP</p>
+</footer>
+
+<!-- スマートフォン用下部ナビゲーション -->
+<nav class="mobile-bottom-nav">
+<a href="index.html">⌂<span>ホーム</span></a>
+<a href="products.html">⌕<span>商品</span></a>
+<button class="mobile-favorite-button" type="button">♡<span>お気に入り</span></button>
+<button class="mobile-cart-button" type="button">🛒<span>カート</span></button>
+</nav>
+
+<!-- クイックビューモーダル -->
+<div aria-hidden="true" class="quick-view-modal" id="quickViewModal">
+<!-- 背景オーバーレイ -->
+<div class="modal-overlay"></div>
+<section aria-labelledby="modalProductName" aria-modal="true" class="modal-panel" role="dialog">
+<button aria-label="閉じる" class="modal-close" type="button">×</button>
+<div class="modal-image-placeholder">商品画像</div>
+<div class="modal-product-info">
+<p class="brand" id="modalBrand">Sample Brand</p>
+<h2 id="modalProductName">商品名</h2>
+<p class="detail-price" id="modalPrice">0円</p>
+<p class="modal-description">
+                        商品詳細ページへ移動せず、概要を確認できるクイックビューです。
+                    </p>
+<button class="button modal-cart-button" type="button">カートに入れる</button>
+</div>
+</section>
+</div>
+
+<!-- カート追加時などに表示するトースト通知 -->
+<div aria-live="polite" class="toast" id="toast" role="status">
+            カートに追加しました
+        </div>
+
+<!-- jQuery本体をCDNから読み込む -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<!-- このサイト専用のjQuery処理 -->
+<script src="script.js"></script>
+</body>
+</html>

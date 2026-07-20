@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>家電ショッピングサイト｜商品詳細</title>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="site-header">
+<a class="logo" href="index.html">KADEN SHOP</a>
+<form class="search-area">
+<input placeholder="商品を検索" type="search"/>
+<button type="submit">検索</button>
+</form>
+<nav class="header-nav">
+<a href="#">ログイン</a>
+<a href="#">お気に入り</a>
+<a href="#">カート</a>
+</nav>
+</header>
+<nav class="category-nav">
+<a href="products.html">テレビ</a>
+<a href="products.html">冷蔵庫</a>
+<a href="products.html">洗濯機</a>
+<a href="products.html">エアコン</a>
+<a href="products.html">掃除機</a>
+<a href="products.html">キッチン家電</a>
+</nav>
+<main class="page-container fade-target">
+<p class="breadcrumb">
+<a href="index.html">トップ</a> &gt;
+            <a href="products.html">商品一覧</a> &gt;
+            商品詳細
+        </p>
+<section class="detail-layout fade-target">
+<div class="detail-image">
+<div class="image-placeholder large">商品画像</div>
+<div class="thumbnail-row">
+<div class="thumbnail">画像1</div>
+<div class="thumbnail">画像2</div>
+<div class="thumbnail">画像3</div>
+</div>
+</div>
+<div class="detail-info">
+<p class="brand">Sample Brand</p>
+<h1>4K液晶テレビ 50インチ</h1>
+<p class="product-code">商品番号：TV-50001</p>
+<div class="rating">★★★★★ <span>レビュー 24件</span></div>
+<p class="detail-price">89,800円</p>
+<p class="tax-note">税込・送料無料</p>
+<dl class="spec-summary">
+<div>
+<dt>画面サイズ</dt>
+<dd>50インチ</dd>
+</div>
+<div>
+<dt>解像度</dt>
+<dd>4K対応</dd>
+</div>
+<div>
+<dt>在庫状況</dt>
+<dd>在庫あり</dd>
+</div>
+</dl>
+<div class="purchase-area sticky-purchase-area">
+<label for="quantity">数量</label>
+<select id="quantity">
+<option>1</option>
+<option>2</option>
+<option>3</option>
+</select>
+<button class="button cart-button js-cart-button" type="button">カートに入れる</button>
+<button class="button favorite-button js-favorite-button" type="button">お気に入りに追加</button>
+</div>
+</div>
+</section>
+<section class="content-section product-description fade-target">
+<h2>商品説明</h2>
+<p>
+                高画質な4K映像を楽しめる50インチ液晶テレビです。
+                動画配信サービスにも対応し、リビングで快適に映像を楽しめます。
+            </p>
+</section>
+<section class="content-section fade-target">
+<h2>主な仕様</h2>
+<table class="spec-table">
+<tr><th>メーカー</th><td>Sample Brand</td></tr>
+<tr><th>型番</th><td>TV-50001</td></tr>
+<tr><th>サイズ</th><td>幅1120 × 高さ720 × 奥行250mm</td></tr>
+<tr><th>重量</th><td>約12kg</td></tr>
+<tr><th>保証期間</th><td>1年間</td></tr>
+</table>
+</section>
+</main>
+<footer class="site-footer">
+<p>会社情報　｜　利用規約　｜　お問い合わせ</p>
+<p>© 2026 KADEN SHOP</p>
+</footer>
+
+<!-- スマートフォン用下部ナビゲーション -->
+<nav class="mobile-bottom-nav">
+<a href="index.html">⌂<span>ホーム</span></a>
+<a href="products.html">⌕<span>商品</span></a>
+<button class="mobile-favorite-button" type="button">♡<span>お気に入り</span></button>
+<button class="mobile-cart-button" type="button">🛒<span>カート</span></button>
+</nav>
+
+<!-- クイックビューモーダル -->
+<div aria-hidden="true" class="quick-view-modal" id="quickViewModal">
+<!-- 背景オーバーレイ -->
+<div class="modal-overlay"></div>
+<section aria-labelledby="modalProductName" aria-modal="true" class="modal-panel" role="dialog">
+<button aria-label="閉じる" class="modal-close" type="button">×</button>
+<div class="modal-image-placeholder">商品画像</div>
+<div class="modal-product-info">
+<p class="brand" id="modalBrand">Sample Brand</p>
+<h2 id="modalProductName">商品名</h2>
+<p class="detail-price" id="modalPrice">0円</p>
+<p class="modal-description">
+                        商品詳細ページへ移動せず、概要を確認できるクイックビューです。
+                    </p>
+<button class="button modal-cart-button" type="button">カートに入れる</button>
+</div>
+</section>
+</div>
+
+<!-- カート追加時などに表示するトースト通知 -->
+<div aria-live="polite" class="toast" id="toast" role="status">
+            カートに追加しました
+        </div>
+
+<!-- jQuery本体をCDNから読み込む -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<!-- このサイト専用のjQuery処理 -->
+<script src="script.js"></script>
+</body>
+</html>
