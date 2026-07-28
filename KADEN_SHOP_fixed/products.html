@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KADEN SHOP | 商品一覧</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header class="site-header">
+
+        <div class="logo">
+            <a href="index.html">KADEN SHOP</a>
+        </div>
+
+        <form class="search-form" action="products.html" method="get">
+            <label class="visually-hidden" for="site-search">商品を検索</label>
+            <input id="site-search" type="search" name="keyword" placeholder="商品名・メーカー名で検索">
+            <button type="submit">検索</button>
+        </form>
+
+        <nav class="header-nav" aria-label="メインメニュー">
+
+            <ul>
+
+                <li><a href="index.html">ホーム</a></li>
+
+                <li><a href="cart.html">カート</a></li>
+
+                <li><a href="#" class="js-placeholder-link">ログイン</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Category -->
+
+    <nav class="category-nav" aria-label="商品カテゴリー">
+
+        <a href="products.html?category=テレビ">テレビ</a>
+        <a href="products.html?category=冷蔵庫">冷蔵庫</a>
+        <a href="products.html?category=洗濯機">洗濯機</a>
+        <a href="products.html?category=掃除機">掃除機</a>
+        <a href="products.html?category=エアコン">エアコン</a>
+        <a href="products.html?category=キッチン家電">キッチン家電</a>
+
+    </nav>
+
+    <main>
+
+        <!-- Page Title -->
+
+        <section class="page-title">
+
+            <h1>商品一覧</h1>
+
+            <p>カテゴリーから商品を探すことができます。</p>
+
+        </section>
+
+        <!-- Filter -->
+
+        <section class="filter-section" aria-label="商品絞り込み">
+            <label>
+                カテゴリー
+                <select id="category-filter">
+                    <option value="all">すべて</option>
+                    <option value="テレビ">テレビ</option>
+                    <option value="冷蔵庫">冷蔵庫</option>
+                    <option value="洗濯機">洗濯機</option>
+                    <option value="掃除機">掃除機</option>
+                    <option value="エアコン">エアコン</option>
+                    <option value="キッチン家電">キッチン家電</option>
+                    <option value="空気清浄機">空気清浄機</option>
+                </select>
+            </label>
+
+            <label>
+                価格帯
+                <select id="price-filter">
+                    <option value="all">指定なし</option>
+                    <option value="0-30000">3万円未満</option>
+                    <option value="30000-100000">3万円～10万円</option>
+                    <option value="100000-9999999">10万円以上</option>
+                </select>
+            </label>
+
+            <label>
+                並び替え
+                <select id="sort-filter">
+                    <option value="default">おすすめ順</option>
+                    <option value="price-asc">価格が安い順</option>
+                    <option value="price-desc">価格が高い順</option>
+                    <option value="rating-desc">評価が高い順</option>
+                </select>
+            </label>
+
+            <p id="result-count" class="result-count" aria-live="polite"></p>
+        </section>
+
+        <!-- Product List -->
+
+        <section class="content-section">
+
+            <div class="product-grid">
+
+                <article class="product-card" data-name="4K液晶テレビ 50インチ" data-category="テレビ" data-price="89800" data-rating="4.8">
+                    <button class="card-favorite-button" type="button" aria-label="4K液晶テレビ 50インチをお気に入りに追加">♡</button>
+
+                    <div class="product-image">商品画像</div>
+
+                    <p class="brand">Panasonic</p>
+
+                    <h3>4K液晶テレビ 50インチ</h3>
+
+                    <p class="price">¥89,800</p>
+
+                    <p class="rating">★★★★★（4.8）</p>
+
+                    <p class="delivery">最短翌日配送</p>
+
+                    <a href="detail.html" class="button">詳細を見る</a>
+
+                </article>
+
+                <article class="product-card" data-name="冷蔵庫 350L" data-category="冷蔵庫" data-price="98000" data-rating="4.7">
+                    <button class="card-favorite-button" type="button" aria-label="冷蔵庫 350Lをお気に入りに追加">♡</button>
+
+                    <div class="product-image">商品画像</div>
+
+                    <p class="brand">SHARP</p>
+
+                    <h3>冷蔵庫 350L</h3>
+
+                    <p class="price">¥98,000</p>
+
+                    <p class="rating">★★★★★（4.7）</p>
+
+                    <p class="delivery">最短翌日配送</p>
+
+                    <a href="detail.html" class="button">詳細を見る</a>
+
+                </article>
+
+                <article class="product-card" data-name="ドラム式洗濯乾燥機" data-category="洗濯機" data-price="178000" data-rating="4.9">
+                    <button class="card-favorite-button" type="button" aria-label="ドラム式洗濯乾燥機をお気に入りに追加">♡</button>
+
+                    <div class="product-image">商品画像</div>
+
+                    <p class="brand">HITACHI</p>
+
+                    <h3>ドラム式洗濯乾燥機</h3>
+
+                    <p class="price">¥178,000</p>
+
+                    <p class="rating">★★★★★（4.9）</p>
+
+                    <p class="delivery">最短2日配送</p>
+
+                    <a href="detail.html" class="button">詳細を見る</a>
+
+                </article>
+
+                <article class="product-card" data-name="コードレス掃除機" data-category="掃除機" data-price="49800" data-rating="4.6">
+                    <button class="card-favorite-button" type="button" aria-label="コードレス掃除機をお気に入りに追加">♡</button>
+
+                    <div class="product-image">商品画像</div>
+
+                    <p class="brand">Dyson</p>
+
+                    <h3>コードレス掃除機</h3>
+
+                    <p class="price">¥49,800</p>
+
+                    <p class="rating">★★★★☆（4.6）</p>
+
+                    <p class="delivery">最短翌日配送</p>
+
+                    <a href="detail.html" class="button">詳細を見る</a>
+
+                </article>
+
+                <article class="product-card" data-name="エアコン 14畳用" data-category="エアコン" data-price="118000" data-rating="4.7">
+                    <button class="card-favorite-button" type="button" aria-label="エアコン 14畳用をお気に入りに追加">♡</button>
+
+                    <div class="product-image">商品画像</div>
+
+                    <p class="brand">TOSHIBA</p>
+
+                    <h3>エアコン 14畳用</h3>
+
+                    <p class="price">¥118,000</p>
+
+                    <p class="rating">★★★★★（4.7）</p>
+
+                    <p class="delivery">最短3日配送</p>
+
+                    <a href="detail.html" class="button">詳細を見る</a>
+
+                </article>
+
+                <article class="product-card" data-name="IH炊飯器 5.5合" data-category="キッチン家電" data-price="29800" data-rating="4.5">
+                    <button class="card-favorite-button" type="button" aria-label="IH炊飯器 5.5合をお気に入りに追加">♡</button>
+
+                    <div class="product-image">商品画像</div>
+
+                    <p class="brand">象印</p>
+
+                    <h3>IH炊飯器 5.5合</h3>
+
+                    <p class="price">¥29,800</p>
+
+                    <p class="rating">★★★★☆（4.5）</p>
+
+                    <p class="delivery">最短翌日配送</p>
+
+                    <a href="detail.html" class="button">詳細を見る</a>
+
+                </article>
+
+                <article class="product-card" data-name="空気清浄機" data-category="空気清浄機" data-price="39800" data-rating="4.6">
+                    <button class="card-favorite-button" type="button" aria-label="空気清浄機をお気に入りに追加">♡</button>
+
+                    <div class="product-image">商品画像</div>
+
+                    <p class="brand">Panasonic</p>
+
+                    <h3>空気清浄機</h3>
+
+                    <p class="price">¥39,800</p>
+
+                    <p class="rating">★★★★☆（4.6）</p>
+
+                    <p class="delivery">最短翌日配送</p>
+
+                    <a href="detail.html" class="button">詳細を見る</a>
+
+                </article>
+
+                <article class="product-card" data-name="オーブンレンジ" data-category="キッチン家電" data-price="52800" data-rating="4.8">
+                    <button class="card-favorite-button" type="button" aria-label="オーブンレンジをお気に入りに追加">♡</button>
+
+                    <div class="product-image">商品画像</div>
+
+                    <p class="brand">BALMUDA</p>
+
+                    <h3>オーブンレンジ</h3>
+
+                    <p class="price">¥52,800</p>
+
+                    <p class="rating">★★★★★（4.8）</p>
+
+                    <p class="delivery">最短2日配送</p>
+
+                    <a href="detail.html" class="button">詳細を見る</a>
+
+                </article>
+
+                <article class="product-card" data-name="55型 有機ELテレビ" data-category="テレビ" data-price="168000" data-rating="4.9">
+                    <button class="card-favorite-button" type="button" aria-label="55型 有機ELテレビをお気に入りに追加">♡</button>
+
+                    <div class="product-image">商品画像</div>
+
+                    <p class="brand">SONY</p>
+
+                    <h3>55型 有機ELテレビ</h3>
+
+                    <p class="price">¥168,000</p>
+
+                    <p class="rating">★★★★★（4.9）</p>
+
+                    <p class="delivery">最短3日配送</p>
+
+                    <a href="detail.html" class="button">詳細を見る</a>
+
+                </article>
+
+                <article class="product-card" data-name="縦型洗濯機 8kg" data-category="洗濯機" data-price="74800" data-rating="4.5">
+                    <button class="card-favorite-button" type="button" aria-label="縦型洗濯機 8kgをお気に入りに追加">♡</button>
+
+                    <div class="product-image">商品画像</div>
+
+                    <p class="brand">SHARP</p>
+
+                    <h3>縦型洗濯機 8kg</h3>
+
+                    <p class="price">¥74,800</p>
+
+                    <p class="rating">★★★★☆（4.5）</p>
+
+                    <p class="delivery">最短翌日配送</p>
+
+                    <a href="detail.html" class="button">詳細を見る</a>
+
+                </article>
+
+                <article class="product-card" data-name="ロボット掃除機" data-category="掃除機" data-price="59800" data-rating="4.8">
+                    <button class="card-favorite-button" type="button" aria-label="ロボット掃除機をお気に入りに追加">♡</button>
+
+                    <div class="product-image">商品画像</div>
+
+                    <p class="brand">iRobot</p>
+
+                    <h3>ロボット掃除機</h3>
+
+                    <p class="price">¥59,800</p>
+
+                    <p class="rating">★★★★★（4.8）</p>
+
+                    <p class="delivery">最短2日配送</p>
+
+                    <a href="detail.html" class="button">詳細を見る</a>
+
+                </article>
+
+                <article class="product-card" data-name="電気ケトル" data-category="キッチン家電" data-price="8980" data-rating="4.6">
+                    <button class="card-favorite-button" type="button" aria-label="電気ケトルをお気に入りに追加">♡</button>
+
+                    <div class="product-image">商品画像</div>
+
+                    <p class="brand">TIGER</p>
+
+                    <h3>電気ケトル</h3>
+
+                    <p class="price">¥8,980</p>
+
+                    <p class="rating">★★★★☆（4.6）</p>
+
+                    <p class="delivery">最短翌日配送</p>
+
+                    <a href="detail.html" class="button">詳細を見る</a>
+
+                </article>
+
+            </div>
+                <p id="no-results" class="no-results" hidden>条件に一致する商品がありません。</p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="site-footer">
+
+        <nav class="footer-nav" aria-label="フッターメニュー">
+
+            <a href="#" class="js-placeholder-link">会社概要</a>
+            <a href="#" class="js-placeholder-link">利用規約</a>
+            <a href="#" class="js-placeholder-link">お問い合わせ</a>
+
+        </nav>
+
+        <p>&copy; 2026 KADEN SHOP</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

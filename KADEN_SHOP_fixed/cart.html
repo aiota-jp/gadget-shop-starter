@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KADEN SHOP | カート</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="logo">
+            <a href="index.html">KADEN SHOP</a>
+        </div>
+
+        <form class="search-form" action="products.html" method="get">
+            <label class="visually-hidden" for="site-search">商品を検索</label>
+            <input id="site-search" type="search" name="keyword" placeholder="商品名・メーカー名で検索">
+            <button type="submit">検索</button>
+        </form>
+
+        <nav class="header-nav" aria-label="メインメニュー">
+
+            <ul>
+
+                <li><a href="products.html">商品一覧</a></li>
+
+                <li><a href="cart.html" aria-current="page">カート</a></li>
+
+                <li><a href="#" class="js-placeholder-link">ログイン</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Category -->
+    <nav class="category-nav" aria-label="商品カテゴリー">
+
+        <a href="products.html">テレビ</a>
+        <a href="products.html">冷蔵庫</a>
+        <a href="products.html">洗濯機</a>
+        <a href="products.html">掃除機</a>
+        <a href="products.html">エアコン</a>
+        <a href="products.html">キッチン家電</a>
+
+    </nav>
+
+    <main>
+
+        <!-- ページタイトル -->
+        <section class="page-title">
+
+            <h1>ショッピングカート</h1>
+
+            <p>購入する商品をご確認ください。</p>
+
+        </section>
+
+        <!-- カート一覧 -->
+        <section class="cart-section">
+
+            <table class="cart-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>商品</th>
+
+                        <th>価格</th>
+
+                        <th>数量</th>
+
+                        <th>小計</th>
+
+                        <th></th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="cart-items">
+
+                    <tr>
+
+                        <td>
+
+                            <div class="cart-product">
+
+                                <div class="cart-image">
+                                    商品画像
+                                </div>
+
+                                <div>
+
+                                    <h3>4K液晶テレビ 50インチ</h3>
+
+                                    <p>Panasonic</p>
+
+                                    <p>最短翌日配送</p>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+                        <td class="unit-price" data-price="89800">¥89,800</td>
+
+                        <td>
+
+                            <select class="quantity" aria-label="4K液晶テレビ 50インチの数量">
+
+                                <option selected>1</option>
+
+                                <option>2</option>
+
+                                <option>3</option>
+
+                            </select>
+
+                        </td>
+
+                        <td class="subtotal">¥89,800</td>
+
+                        <td>
+
+                            <button class="remove-button" type="button" aria-label="4K液晶テレビ 50インチを削除">
+
+                                削除
+
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>
+
+                            <div class="cart-product">
+
+                                <div class="cart-image">
+                                    商品画像
+                                </div>
+
+                                <div>
+
+                                    <h3>コードレス掃除機</h3>
+
+                                    <p>Dyson</p>
+
+                                    <p>最短翌日配送</p>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+                        <td class="unit-price" data-price="49800">¥49,800</td>
+
+                        <td>
+
+                            <select class="quantity" aria-label="コードレス掃除機の数量">
+
+                                <option>1</option>
+
+                                <option selected>2</option>
+
+                                <option>3</option>
+
+                            </select>
+
+                        </td>
+
+                        <td class="subtotal">¥99,600</td>
+
+                        <td>
+
+                            <button class="remove-button" type="button" aria-label="コードレス掃除機を削除">
+
+                                削除
+
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+            <p id="empty-cart-message" class="empty-cart-message" hidden>カートに商品がありません。</p>
+
+        </section>
+
+        <!-- 合計金額 -->
+        <section class="cart-summary">
+
+            <h2>ご注文内容</h2>
+
+            <table class="summary-table">
+
+                <tr>
+
+                    <th>商品合計</th>
+
+                    <td class="items-total">¥189,400</td>
+
+                </tr>
+
+                <tr>
+
+                    <th>送料</th>
+
+                    <td class="shipping-fee" data-shipping="0">¥0</td>
+
+                </tr>
+
+                <tr>
+
+                    <th>合計金額</th>
+
+                    <td class="total-price">
+
+                        ¥189,400
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+            <div class="cart-buttons">
+
+                <a href="products.html" class="button secondary">
+
+                    買い物を続ける
+
+                </a>
+
+                <a href="checkout.html" class="button">
+
+                    注文確認へ進む
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="site-footer">
+
+        <nav class="footer-nav" aria-label="フッターメニュー">
+
+            <a href="#" class="js-placeholder-link">会社概要</a>
+
+            <a href="#" class="js-placeholder-link">利用規約</a>
+
+            <a href="#" class="js-placeholder-link">お問い合わせ</a>
+
+        </nav>
+
+        <p>
+
+            &copy; 2026 KADEN SHOP
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

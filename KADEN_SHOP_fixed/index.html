@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KADEN SHOP | トップページ</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===============================
+         Header
+    ================================ -->
+    <header class="site-header">
+
+        <div class="logo">
+            <a href="index.html">KADEN SHOP</a>
+        </div>
+
+        <form class="search-form" action="products.html" method="get">
+            <label class="visually-hidden" for="site-search">商品を検索</label>
+            <input id="site-search" type="search" name="keyword" placeholder="商品名・メーカー名で検索">
+            <button type="submit">検索</button>
+        </form>
+
+        <nav class="header-nav" aria-label="メインメニュー">
+            <ul>
+                <li><a href="products.html">商品一覧</a></li>
+                <li><a href="cart.html">カート</a></li>
+                <li><a href="#" class="js-placeholder-link">ログイン</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- ===============================
+         Category Navigation
+    ================================ -->
+    <nav class="category-nav" aria-label="商品カテゴリー">
+
+        <a href="products.html">テレビ</a>
+        <a href="products.html">冷蔵庫</a>
+        <a href="products.html">洗濯機</a>
+        <a href="products.html">掃除機</a>
+        <a href="products.html">エアコン</a>
+        <a href="products.html">キッチン家電</a>
+
+    </nav>
+
+    <main>
+
+        <!-- ===============================
+             Hero
+        ================================ -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="hero-label">SUMMER SALE</p>
+
+                <h1>
+                    あなたの暮らしを<br>
+                    家電でもっと快適に。
+                </h1>
+
+                <p>
+                    人気メーカーの商品を豊富に取り揃えています。<br>
+                    レビューや配送予定日を確認して安心して購入できます。
+                </p>
+
+                <a href="products.html" class="button">
+                    商品一覧を見る
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- ===============================
+             Category
+        ================================ -->
+        <section class="content-section">
+
+            <h2>カテゴリー</h2>
+
+            <div class="category-grid">
+
+                <a href="products.html" class="category-card">📺 テレビ</a>
+
+                <a href="products.html" class="category-card">🧊 冷蔵庫</a>
+
+                <a href="products.html" class="category-card">🧺 洗濯機</a>
+
+                <a href="products.html" class="category-card">🧹 掃除機</a>
+
+            </div>
+
+        </section>
+
+        <!-- ===============================
+             Recommended Products
+        ================================ -->
+        <section class="content-section">
+
+            <div class="section-heading">
+
+                <h2>おすすめ商品</h2>
+
+                <a href="products.html">
+                    一覧を見る →
+                </a>
+
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <button class="card-favorite-button" type="button" aria-label="お気に入りに追加">♡</button>
+
+                    <div class="product-image">
+                        商品画像
+                    </div>
+
+                    <p class="brand">
+                        Panasonic
+                    </p>
+
+                    <h3>
+                        4K液晶テレビ 50インチ
+                    </h3>
+
+                    <p class="price">
+                        ¥89,800
+                    </p>
+
+                    <p class="rating">
+                        ★★★★★（4.8）
+                    </p>
+
+                    <p class="delivery">
+                        最短翌日配送
+                    </p>
+
+                    <a href="detail.html" class="button">
+                        詳細を見る
+                    </a>
+
+                </article>
+
+                <article class="product-card">
+                    <button class="card-favorite-button" type="button" aria-label="お気に入りに追加">♡</button>
+
+                    <div class="product-image">
+                        商品画像
+                    </div>
+
+                    <p class="brand">
+                        SHARP
+                    </p>
+
+                    <h3>
+                        冷蔵庫 350L
+                    </h3>
+
+                    <p class="price">
+                        ¥98,000
+                    </p>
+
+                    <p class="rating">
+                        ★★★★★（4.7）
+                    </p>
+
+                    <p class="delivery">
+                        最短翌日配送
+                    </p>
+
+                    <a href="detail.html" class="button">
+                        詳細を見る
+                    </a>
+
+                </article>
+
+                <article class="product-card">
+                    <button class="card-favorite-button" type="button" aria-label="お気に入りに追加">♡</button>
+
+                    <div class="product-image">
+                        商品画像
+                    </div>
+
+                    <p class="brand">
+                        HITACHI
+                    </p>
+
+                    <h3>
+                        ドラム式洗濯乾燥機
+                    </h3>
+
+                    <p class="price">
+                        ¥178,000
+                    </p>
+
+                    <p class="rating">
+                        ★★★★★（4.9）
+                    </p>
+
+                    <p class="delivery">
+                        最短2日配送
+                    </p>
+
+                    <a href="detail.html" class="button">
+                        詳細を見る
+                    </a>
+
+                </article>
+
+                <article class="product-card">
+                    <button class="card-favorite-button" type="button" aria-label="お気に入りに追加">♡</button>
+
+                    <div class="product-image">
+                        商品画像
+                    </div>
+
+                    <p class="brand">
+                        Dyson
+                    </p>
+
+                    <h3>
+                        コードレス掃除機
+                    </h3>
+
+                    <p class="price">
+                        ¥49,800
+                    </p>
+
+                    <p class="rating">
+                        ★★★★☆（4.6）
+                    </p>
+
+                    <p class="delivery">
+                        最短翌日配送
+                    </p>
+
+                    <a href="detail.html" class="button">
+                        詳細を見る
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ===============================
+         Footer
+    ================================ -->
+    <footer class="site-footer">
+
+        <nav class="footer-nav" aria-label="フッターメニュー">
+
+            <a href="#" class="js-placeholder-link">会社概要</a>
+
+            <a href="#" class="js-placeholder-link">利用規約</a>
+
+            <a href="#" class="js-placeholder-link">お問い合わせ</a>
+
+        </nav>
+
+        <p>
+            &copy; 2026 KADEN SHOP
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

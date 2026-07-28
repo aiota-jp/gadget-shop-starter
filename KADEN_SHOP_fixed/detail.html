@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KADEN SHOP | 商品詳細</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="logo">
+            <a href="index.html">KADEN SHOP</a>
+        </div>
+
+        <form class="search-form" action="products.html" method="get">
+            <label class="visually-hidden" for="site-search">商品を検索</label>
+            <input id="site-search" type="search" name="keyword" placeholder="商品名・メーカー名で検索">
+            <button type="submit">検索</button>
+        </form>
+
+        <nav class="header-nav" aria-label="メインメニュー">
+            <ul>
+                <li><a href="products.html">商品一覧</a></li>
+                <li><a href="cart.html">カート</a></li>
+                <li><a href="#" class="js-placeholder-link">ログイン</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Category -->
+    <nav class="category-nav" aria-label="商品カテゴリー">
+
+        <a href="products.html">テレビ</a>
+        <a href="products.html">冷蔵庫</a>
+        <a href="products.html">洗濯機</a>
+        <a href="products.html">掃除機</a>
+        <a href="products.html">エアコン</a>
+        <a href="products.html">キッチン家電</a>
+
+    </nav>
+
+    <main>
+
+        <!-- パンくず -->
+        <nav class="breadcrumb">
+            <a href="index.html">ホーム</a>
+            <span>＞</span>
+            <a href="products.html">商品一覧</a>
+            <span>＞</span>
+            <span>4K液晶テレビ 50インチ</span>
+        </nav>
+
+        <!-- 商品詳細 -->
+        <section class="detail-container product-detail">
+
+            <div class="detail-image">
+
+                <div class="main-image image-placeholder" aria-label="4K液晶テレビの商品画像">商品画像</div>
+
+                <div class="thumbnail-list">
+
+                    <button class="thumbnail active" type="button" data-image-label="商品画像">画像1</button>
+                    <button class="thumbnail" type="button" data-image-label="正面画像">画像2</button>
+                    <button class="thumbnail" type="button" data-image-label="側面画像">画像3</button>
+
+                </div>
+
+            </div>
+
+            <div class="detail-info">
+
+                <p class="brand">
+                    Panasonic
+                </p>
+
+                <h1>
+                    4K液晶テレビ 50インチ
+                </h1>
+
+                <p class="rating">
+                    ★★★★★（4.8）
+                </p>
+
+                <p class="price">
+                    ¥89,800（税込）
+                </p>
+
+                <p class="stock in-stock">
+                    在庫あり
+                </p>
+
+                <p class="delivery">
+                    最短翌日配送
+                </p>
+
+                <label>
+
+                    数量
+
+                    <select class="detail-quantity" aria-label="購入数量">
+
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+
+                    </select>
+
+                </label>
+
+                <button class="button cart-button" type="button" data-product-name="4K液晶テレビ 50インチ" data-product-price="89800">
+                    カートに追加
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- 商品説明 -->
+        <section class="content-section">
+
+            <h2>商品説明</h2>
+
+            <p>
+
+                高画質4Kパネルを搭載した50インチ液晶テレビです。
+
+                HDR対応により明暗差を美しく表現し、
+
+                映画やスポーツ観戦を迫力ある映像で楽しめます。
+
+            </p>
+
+            <ul>
+
+                <li>画面サイズ：50インチ</li>
+
+                <li>4K対応</li>
+
+                <li>HDR対応</li>
+
+                <li>Wi-Fi搭載</li>
+
+                <li>Bluetooth対応</li>
+
+            </ul>
+
+        </section>
+
+        <!-- 商品仕様 -->
+        <section class="content-section">
+
+            <h2>商品仕様</h2>
+
+            <table class="spec-table">
+
+                <tr>
+
+                    <th>メーカー</th>
+
+                    <td>Panasonic</td>
+
+                </tr>
+
+                <tr>
+
+                    <th>型番</th>
+
+                    <td>TH-50A1000</td>
+
+                </tr>
+
+                <tr>
+
+                    <th>画面サイズ</th>
+
+                    <td>50インチ</td>
+
+                </tr>
+
+                <tr>
+
+                    <th>重量</th>
+
+                    <td>13.5kg</td>
+
+                </tr>
+
+                <tr>
+
+                    <th>保証</th>
+
+                    <td>メーカー保証1年</td>
+
+                </tr>
+
+            </table>
+
+        </section>
+
+        <!-- レビュー -->
+        <section class="content-section">
+
+            <h2>レビュー</h2>
+
+            <article class="review-card">
+
+                <h3>★★★★★</h3>
+
+                <p>
+
+                    映像がとても綺麗で映画鑑賞に最適です。
+
+                </p>
+
+                <small>30代男性</small>
+
+            </article>
+
+            <article class="review-card">
+
+                <h3>★★★★☆</h3>
+
+                <p>
+
+                    設定も簡単で画質も満足しています。
+
+                </p>
+
+                <small>40代女性</small>
+
+            </article>
+
+            <article class="review-card">
+
+                <h3>★★★★★</h3>
+
+                <p>
+
+                    コストパフォーマンスが非常に良いと思います。
+
+                </p>
+
+                <small>20代男性</small>
+
+            </article>
+
+        </section>
+
+        <!-- 関連商品 -->
+        <section class="content-section">
+
+            <div class="section-heading">
+
+                <h2>関連商品</h2>
+
+                <a href="products.html">
+                    一覧を見る →
+                </a>
+
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <button class="card-favorite-button" type="button" aria-label="お気に入りに追加">♡</button>
+
+                    <div class="product-image">
+                        商品画像
+                    </div>
+
+                    <p class="brand">
+                        SONY
+                    </p>
+
+                    <h3>
+                        有機ELテレビ
+                    </h3>
+
+                    <p class="price">
+                        ¥168,000
+                    </p>
+
+                    <a href="detail.html" class="button">
+                        詳細を見る
+                    </a>
+
+                </article>
+
+                <article class="product-card">
+                    <button class="card-favorite-button" type="button" aria-label="お気に入りに追加">♡</button>
+
+                    <div class="product-image">
+                        商品画像
+                    </div>
+
+                    <p class="brand">
+                        SHARP
+                    </p>
+
+                    <h3>
+                        4Kテレビ
+                    </h3>
+
+                    <p class="price">
+                        ¥118,000
+                    </p>
+
+                    <a href="detail.html" class="button">
+                        詳細を見る
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <nav class="footer-nav" aria-label="フッターメニュー">
+
+            <a href="#" class="js-placeholder-link">会社概要</a>
+
+            <a href="#" class="js-placeholder-link">利用規約</a>
+
+            <a href="#" class="js-placeholder-link">お問い合わせ</a>
+
+        </nav>
+
+        <p>&copy; 2026 KADEN SHOP</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

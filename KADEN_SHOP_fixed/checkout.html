@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KADEN SHOP | 注文確認</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="logo">
+            <a href="index.html">KADEN SHOP</a>
+        </div>
+
+        <form class="search-form" action="products.html" method="get">
+            <label class="visually-hidden" for="site-search">商品を検索</label>
+            <input id="site-search" type="search" name="keyword" placeholder="商品名・メーカー名で検索">
+            <button type="submit">検索</button>
+        </form>
+
+        <nav class="header-nav" aria-label="メインメニュー">
+            <ul>
+                <li><a href="products.html">商品一覧</a></li>
+                <li><a href="cart.html">カート</a></li>
+                <li><a href="#" class="js-placeholder-link">ログイン</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Category -->
+    <nav class="category-nav" aria-label="商品カテゴリー">
+
+        <a href="products.html">テレビ</a>
+        <a href="products.html">冷蔵庫</a>
+        <a href="products.html">洗濯機</a>
+        <a href="products.html">掃除機</a>
+        <a href="products.html">エアコン</a>
+        <a href="products.html">キッチン家電</a>
+
+    </nav>
+
+    <main>
+
+        <section class="page-title">
+
+            <h1>注文確認</h1>
+
+            <p>内容をご確認の上、ご注文を確定してください。</p>
+
+        </section>
+
+        <!-- 配送先 -->
+        <section class="content-section">
+
+            <h2>配送先</h2>
+
+            <table class="summary-table">
+
+                <tr>
+                    <th>お名前</th>
+                    <td>山田 太郎</td>
+                </tr>
+
+                <tr>
+                    <th>住所</th>
+                    <td>〒100-0001 東京都千代田区〇〇1-2-3</td>
+                </tr>
+
+                <tr>
+                    <th>電話番号</th>
+                    <td>090-1234-5678</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <!-- 注文商品 -->
+        <section class="content-section">
+
+            <h2>注文商品</h2>
+
+            <table class="cart-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>商品</th>
+                        <th>数量</th>
+                        <th>金額</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>
+
+                            <div class="cart-product">
+
+                                <div class="cart-image">
+                                    商品画像
+                                </div>
+
+                                <div>
+
+                                    <h3>4K液晶テレビ 50インチ</h3>
+
+                                    <p>Panasonic</p>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+                        <td>1</td>
+
+                        <td>¥89,800</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>
+
+                            <div class="cart-product">
+
+                                <div class="cart-image">
+                                    商品画像
+                                </div>
+
+                                <div>
+
+                                    <h3>コードレス掃除機</h3>
+
+                                    <p>Dyson</p>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+                        <td>2</td>
+
+                        <td>¥99,600</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- 支払い方法 -->
+        <section class="content-section">
+
+            <h2>お支払い方法</h2>
+
+            <p>クレジットカード（**** **** **** 1234）</p>
+
+        </section>
+
+        <!-- 合計 -->
+        <section class="cart-summary">
+
+            <h2>お支払い金額</h2>
+
+            <table class="summary-table">
+
+                <tr>
+
+                    <th>商品合計</th>
+
+                    <td>¥189,400</td>
+
+                </tr>
+
+                <tr>
+
+                    <th>送料</th>
+
+                    <td>¥0</td>
+
+                </tr>
+
+                <tr>
+
+                    <th>合計金額</th>
+
+                    <td class="total-price">
+
+                        ¥189,400
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <th>配送予定日</th>
+
+                    <td>最短翌日～3日以内</td>
+
+                </tr>
+
+            </table>
+
+            <div class="cart-buttons">
+
+                <a href="cart.html" class="button secondary">
+
+                    カートへ戻る
+
+                </a>
+
+                <a href="complete.html" class="button order-confirm-button">
+
+                    注文を確定する
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <nav class="footer-nav" aria-label="フッターメニュー">
+
+            <a href="#" class="js-placeholder-link">会社概要</a>
+            <a href="#" class="js-placeholder-link">利用規約</a>
+            <a href="#" class="js-placeholder-link">お問い合わせ</a>
+
+        </nav>
+
+        <p>&copy; 2026 KADEN SHOP</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
